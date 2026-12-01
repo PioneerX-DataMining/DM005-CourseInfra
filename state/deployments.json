@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-01T16:45:21.610Z",
-  "lastDeploymentId": "dplgpajj4fw6",
+  "lastSuccessfulDeployment": "2026-12-01T21:47:48.543Z",
+  "lastDeploymentId": "dpkhs1b0irxe",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -87,7 +87,7 @@
     "DM023": {
       "repo": "PioneerX-DataMining/DM023-TaskRemind",
       "branch": "main",
-      "sha": "aca22f20ba66aaac7a44613dbf104ccb6d68c939",
+      "sha": "f91fd04399b06541fcd060dd3a8b00926ce7a7bd",
       "mount": "/projects/dm023/"
     },
     "DM024": {
