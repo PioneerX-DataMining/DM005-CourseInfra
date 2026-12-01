@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-01T00:20:42.283Z",
-  "lastDeploymentId": "dp2xdgvfqshm",
+  "lastSuccessfulDeployment": "2026-12-01T00:30:19.195Z",
+  "lastDeploymentId": "dpd4nxb5cqv5",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -69,7 +69,7 @@
     "DM020": {
       "repo": "PioneerX-DataMining/DM020-Magic-Wardrobe",
       "branch": "main",
-      "sha": "b522ec02bdcdac95f2bc2e913f69393f8f768059",
+      "sha": "36e4d0b998a30b03c705122f9583a8c9c5c32994",
       "mount": "/projects/dm020/"
     },
     "DM021": {
