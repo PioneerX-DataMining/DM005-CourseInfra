@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-02T14:31:22.082Z",
-  "lastDeploymentId": "dppl34c0ziv7",
+  "lastSuccessfulDeployment": "2026-12-02T14:38:13.180Z",
+  "lastDeploymentId": "dph7ypcywunc",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -111,7 +111,7 @@
     "DM027": {
       "repo": "PioneerX-DataMining/DM027-Aimlab",
       "branch": "main",
-      "sha": "e3e904ae97ce4f12ab6a189f7f8762f6db24f1b4",
+      "sha": "20afe47c2bf7159cf8aacc0b1506c225022ed156",
       "mount": "/projects/dm027/"
     },
     "DM028": {
