@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-08T08:34:09.469Z",
-  "lastDeploymentId": "dp03rvv6xej9",
+  "lastSuccessfulDeployment": "2026-12-08T08:48:52.411Z",
+  "lastDeploymentId": "dpa6vdcuv2d2",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
       "repo": "PioneerX-DataMining/DM001-course-hub",
       "branch": "main",
-      "sha": "333487f3394969e652e843ecb22c9554ef767d89",
+      "sha": "9bcc27d327e2d3c27d30c2e3d57102e296330390",
       "mount": "/"
     },
     "DM011": {
