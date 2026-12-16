@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-16T15:17:18.657Z",
-  "lastDeploymentId": "dpy47mkghi70",
+  "lastSuccessfulDeployment": "2026-12-16T15:24:04.848Z",
+  "lastDeploymentId": "dpdjl55ojysm",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -93,7 +93,7 @@
     "DM024": {
       "repo": "PioneerX-DataMining/DM024-Tally",
       "branch": "main",
-      "sha": "e5d3e8f9de64db334428477a0b968402c2f295cd",
+      "sha": "84a55360f81624cb4c364d96ac94ddbebfef83bc",
       "mount": "/projects/dm024/"
     },
     "DM025": {
