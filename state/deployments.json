@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-16T00:25:00.053Z",
-  "lastDeploymentId": "dp692vuswqqj",
+  "lastSuccessfulDeployment": "2026-12-16T00:39:38.119Z",
+  "lastDeploymentId": "dpcn4sm9oiu5",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -81,7 +81,7 @@
     "DM022": {
       "repo": "PioneerX-DataMining/DM022-GameBox",
       "branch": "main",
-      "sha": "d22299f4c15f4470cf9d8fa2a62038cac517688e",
+      "sha": "709ee4c3ac2f18affba6dbbb7edb47970cd4960f",
       "mount": "/projects/dm022/"
     },
     "DM023": {
