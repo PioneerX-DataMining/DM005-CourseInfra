@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-18T08:25:45.993Z",
-  "lastDeploymentId": "dpmaftnrlwva",
+  "lastSuccessfulDeployment": "2026-12-19T06:06:07.232Z",
+  "lastDeploymentId": "dpax7omq5buj",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -105,7 +105,7 @@
     "DM026": {
       "repo": "PioneerX-DataMining/DM026-ScoreConverter",
       "branch": "main",
-      "sha": "8030c090bdc774d78ca9f5bf65e6849f03d92728",
+      "sha": "ad912799d1bd1330b14fb0efc209a132de8f3f19",
       "mount": "/projects/dm026/"
     },
     "DM027": {
