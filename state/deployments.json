@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-19T06:06:07.232Z",
-  "lastDeploymentId": "dpax7omq5buj",
+  "lastSuccessfulDeployment": "2026-12-20T13:40:37.278Z",
+  "lastDeploymentId": "dpd03372lvxf",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -27,7 +27,7 @@
     "DM013": {
       "repo": "PioneerX-DataMining/DM013-BioChemLearn",
       "branch": "main",
-      "sha": "ad42c471afc08a3656d0c8ac6a29849577488b6d",
+      "sha": "bb95810705a5ef29e8751491a358a7c8d1c919e7",
       "mount": "/projects/dm013/"
     },
     "DM014": {
