@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-22T17:52:03.795Z",
-  "lastDeploymentId": "dpmebtz4rlxh",
+  "lastSuccessfulDeployment": "2026-12-22T18:05:09.816Z",
+  "lastDeploymentId": "dpppe7fu4lhj",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -63,7 +63,7 @@
     "DM019": {
       "repo": "PioneerX-DataMining/DM019-Trip-Planner",
       "branch": "main",
-      "sha": "138a598f6e9ecc91fd23809d4a8b5518ab7737f5",
+      "sha": "78fddb9d9f42b934d2b12c91cc8dd054e6ff073b",
       "mount": "/projects/dm019/"
     },
     "DM020": {
@@ -87,7 +87,7 @@
     "DM023": {
       "repo": "PioneerX-DataMining/DM023-TaskRemind",
       "branch": "main",
-      "sha": "12a5d38011ce02751bb36d9bd815ac36b9dc70c5",
+      "sha": "40394613a837a565bb0f36136f83d7761fae0d09",
       "mount": "/projects/dm023/"
     },
     "DM024": {
