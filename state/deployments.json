@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-22T15:52:01.308Z",
-  "lastDeploymentId": "dpcc4v4deqrw",
+  "lastSuccessfulDeployment": "2026-12-22T16:44:30.346Z",
+  "lastDeploymentId": "dp349wmv08dx",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -57,7 +57,7 @@
     "DM018": {
       "repo": "PioneerX-DataMining/DM018-Micro-World",
       "branch": "main",
-      "sha": "6ed77b79b535f4ccd2c9c76ba5d8ac633cf0eb67",
+      "sha": "7f5a3c1641c6cd7e9c75facab02e58b0a4a82dce",
       "mount": "/projects/dm018/"
     },
     "DM019": {
