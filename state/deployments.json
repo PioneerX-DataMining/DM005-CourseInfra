@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-22T15:48:24.405Z",
-  "lastDeploymentId": "dp5i08svy7so",
+  "lastSuccessfulDeployment": "2026-12-22T15:52:01.308Z",
+  "lastDeploymentId": "dpcc4v4deqrw",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -87,7 +87,7 @@
     "DM023": {
       "repo": "PioneerX-DataMining/DM023-TaskRemind",
       "branch": "main",
-      "sha": "f91fd04399b06541fcd060dd3a8b00926ce7a7bd",
+      "sha": "26a2a4ee0fe7c8813c867a686ea9f501a2eac399",
       "mount": "/projects/dm023/"
     },
     "DM024": {
@@ -99,7 +99,7 @@
     "DM025": {
       "repo": "PioneerX-DataMining/DM025-Mindful-Nest",
       "branch": "main",
-      "sha": "2ecd1565e70b256d9e5ee832bbc8d0ddf6ec8d1b",
+      "sha": "55c44c91b02c8ed6453989f0a8bce95dfe28ee73",
       "mount": "/projects/dm025/"
     },
     "DM026": {
