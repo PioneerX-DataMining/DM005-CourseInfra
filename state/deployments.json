@@ -2,14 +2,14 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-22T13:39:44.266Z",
-  "lastDeploymentId": "dpb7uehz2izx",
+  "lastSuccessfulDeployment": "2026-12-22T15:02:38.439Z",
+  "lastDeploymentId": "dpu706rh62bl",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
       "repo": "PioneerX-DataMining/DM001-course-hub",
       "branch": "main",
-      "sha": "239ec819d2730de214d0eb0a8e093ad61b062a9d",
+      "sha": "94c949089934d33d5dee3da36eb9b6c3f7872468",
       "mount": "/"
     },
     "DM011": {
@@ -69,7 +69,7 @@
     "DM020": {
       "repo": "PioneerX-DataMining/DM020-Magic-Wardrobe",
       "branch": "main",
-      "sha": "36e4d0b998a30b03c705122f9583a8c9c5c32994",
+      "sha": "bd3ce691912c4a2f128854183d46274085ee6ad6",
       "mount": "/projects/dm020/"
     },
     "DM021": {
@@ -105,7 +105,7 @@
     "DM026": {
       "repo": "PioneerX-DataMining/DM026-ScoreConverter",
       "branch": "main",
-      "sha": "ad912799d1bd1330b14fb0efc209a132de8f3f19",
+      "sha": "425c04f374724d44eb3f7e77e9ad7e1eb3b401d5",
       "mount": "/projects/dm026/"
     },
     "DM027": {
