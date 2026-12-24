@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-24T04:37:06.989Z",
-  "lastDeploymentId": "dp155060r6fv",
+  "lastSuccessfulDeployment": "2026-12-24T11:47:56.876Z",
+  "lastDeploymentId": "dpzur218mhng",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -21,7 +21,7 @@
     "DM012": {
       "repo": "PioneerX-DataMining/DM012-Calorie-Calculator",
       "branch": "main",
-      "sha": "f1a8d3eb44b391e6d177f8efca749247bf4da1ee",
+      "sha": "4778c0a91292eb7cc4eed6611107d4ff687aad02",
       "mount": "/projects/dm012/"
     },
     "DM013": {
