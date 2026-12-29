@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-29T16:50:49.365Z",
-  "lastDeploymentId": "dpog39zvvcru",
+  "lastSuccessfulDeployment": "2026-12-29T17:01:23.332Z",
+  "lastDeploymentId": "dp2w0pf16o6j",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -33,7 +33,7 @@
     "DM014": {
       "repo": "PioneerX-DataMining/DM014-Smile-Elf",
       "branch": "main",
-      "sha": "4fe25dc22321fc9df8f2b88b7815f6ada0614f48",
+      "sha": "f7bd970d275bcd705367ddcddceee14f9a269afd",
       "mount": "/projects/dm014/"
     },
     "DM015": {
