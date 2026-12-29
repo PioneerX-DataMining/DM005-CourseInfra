@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-29T13:01:26.535Z",
-  "lastDeploymentId": "dp4zakpt05ry",
+  "lastSuccessfulDeployment": "2026-12-29T13:03:37.134Z",
+  "lastDeploymentId": "dpnz7fyngw1u",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -123,7 +123,7 @@
     "DM029": {
       "repo": "PioneerX-DataMining/DM029-Smart-Course-Planner",
       "branch": "main",
-      "sha": "17e2fda06408837ca5c3796f65b0bcc95e4f957b",
+      "sha": "a20381e39b15142d6ee4b4e825896dd24aeb965c",
       "mount": "/projects/dm029/"
     },
     "DM030": {
