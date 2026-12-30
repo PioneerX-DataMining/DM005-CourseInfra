@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-30T02:08:14.899Z",
-  "lastDeploymentId": "dpfuv0q578o8",
+  "lastSuccessfulDeployment": "2026-12-30T02:36:17.058Z",
+  "lastDeploymentId": "dpkvpzm5pblk",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -75,7 +75,7 @@
     "DM021": {
       "repo": "PioneerX-DataMining/DM021-GlycoMine",
       "branch": "main",
-      "sha": "63227e78c615e7fc0477cbacf46786593a6c6c25",
+      "sha": "cbaeee5cff1307958f66fed39da15aa7b2cf0ada",
       "mount": "/projects/dm021/"
     },
     "DM022": {
