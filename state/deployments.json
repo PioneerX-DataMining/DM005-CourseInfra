@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "gatewayProject": "dm-course-gateway",
   "gatewayProjectId": "makers-ssul1zh8kx7t",
-  "lastSuccessfulDeployment": "2026-12-30T01:10:47.427Z",
-  "lastDeploymentId": "dpga4bm4r7hc",
+  "lastSuccessfulDeployment": "2026-12-30T01:20:38.382Z",
+  "lastDeploymentId": "dp30igkfd0x7",
   "lastDeploymentStatus": "Success",
   "apps": {
     "DM001": {
@@ -117,7 +117,7 @@
     "DM028": {
       "repo": "PioneerX-DataMining/DM028-HostGuestCompute",
       "branch": "main",
-      "sha": "117d5442a0738d061a158da3c416e9929de76bb2",
+      "sha": "3b20a93485ba486805760e2fcccec358f06145c0",
       "mount": "/projects/dm028/"
     },
     "DM029": {
